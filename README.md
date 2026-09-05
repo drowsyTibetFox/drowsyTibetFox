@@ -1,3 +1,3 @@
-# 🦊 Lazy Tibet Fox Archive
+# Alt Account.
 
-## ⚠️ 자기만족용 아카이브 | 방치될 수 있음
+## Side quest account. Experiments, half-built tools, and questionable commits.
